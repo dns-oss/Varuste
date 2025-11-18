@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Competitive Analysis Report - Varuste</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Custom styles to match the dark theme and font */
+        body {
+            background-color: #111827; /* Dark gray background */
+            font-family: 'Inter', sans-serif;
+        }
+        .report-card {
+            background-color: #1f2937; /* Lighter gray card background */
+        }
+        .header-bg {
+            background-color: #2563eb; /* Medium blue (bg-blue-600) */
+        }
+        .text-green-highlight {
+            color: #4ade80; /* text-green-400 */
+        }
+        .text-red-highlight {
+            color: #f87171; /* text-red-400 */
+        }
+        .table-header {
+            background-color: #374151; /* bg-gray-700 */
+        }
+        /* Alternating row colors for table body */
+        .table-row-even {
+            background-color: #1f2937; /* Same as card background */
+        }
+        .table-row-odd {
+            background-color: #37415133; /* Slightly lighter shade for contrast */
+        }
+    </style>
+    <script>
+        function downloadReport() {
+            const htmlContent = document.documentElement.outerHTML;
+            const blob = new Blob([htmlContent], { type: 'text/html' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = 'Competitive_Analysis_Report.html';
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            URL.revokeObjectURL(url);
+        }
+    </script>
+</head>
+<body class="p-8">
+
+    <div class="max-w-6xl mx-auto report-card rounded-xl shadow-2xl p-8 text-gray-200">
+
+        <header class="header-bg p-6 rounded-t-xl mb-8">
+            <h1 class="text-3xl font-bold text-white mb-1">Competitive Price Positioning Analysis</h1>
+            <p class="text-sm text-blue-100">Report Generated: November 18, 2025</p>
+        </header>
+
+        <section class="mb-8">
+            <h2 class="text-xl font-semibold border-b border-gray-600 pb-2 mb-4 text-white">Executive Summary 🚀</h2>
+            <p class="text-gray-300 leading-relaxed">
+                The recent price decreases have significantly improved **Varuste's competitive positioning**. The strategy was highly effective, successfully moving the majority of products into the top competitive tiers. A substantial <span class="text-green-highlight">35.3%</span> of decreased products are now market **price leaders**, holding the lowest available price.
+                The focus should now shift to capitalizing on the established competitive advantage and exploring targeted price increases in middle/lower-tier or non-competitive product segments to maximize margin while maintaining market share.
+            </p>
+        </section>
+
+        <section class="mb-8">
+            <h2 class="text-xl font-semibold border-b border-gray-600 pb-2 mb-4 text-white">Key Findings & Competitive Edge 🎯</h2>
+            <ul class="space-y-3 list-disc list-inside text-gray-300">
+                [cite_start]<li><strong class="text-green-highlight">Market Price Leaders:</strong> <span class="text-green-highlight">35.3%</span> of decreased products (<span class="text-green-highlight">386 out of 1,094</span>) are now market price leaders, meaning Varuste offers the lowest price available. [cite: 18, 19, 52, 53]</li>
+                [cite_start]<li><strong class="text-green-highlight">Top 3 Positions:</strong> <span class="text-green-highlight">67.5%</span> of products with competition (<span class="text-green-highlight">739 out of 1,094</span>) are now in the top 3 cheapest positions in their respective markets, demonstrating a strong competitive stance. [cite: 20, 54]</li>
+                [cite_start]<li><strong class="text-green-highlight">Targeted Decreases:</strong> Only <span class="text-red-highlight">6 products</span> remain in lower competitive tiers (<span class="text-red-highlight">11th place or worse</span>), indicating the decreases were well-targeted and highly effective. [cite: 21, 55]</li>
+            </ul>
+        </section>
+
+        <section class="mb-8">
+            <h2 class="text-xl font-semibold border-b border-gray-600 pb-2 mb-4 text-white">Price Positioning Snapshot 📊</h2>
+            <div class="overflow-x-auto rounded-lg shadow-lg">
+                <table class="min-w-full text-sm text-left text-gray-400">
+                    <thead class="text-xs uppercase table-header">
+                        <tr>
+                            <th scope="col" class="px-6 py-3">
+                                Competitive Tier
+                            </th>
+                            <th scope="col" class="px-6 py-3">
+                                Total Products
+                            </th>
+                            <th scope="col" class="px-6 py-3">
+                                Average Price (EUR)
+                            </th>
+                            <th scope="col" class="px-6 py-3">
+                                Competitiveness
+                            </th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="table-row-even border-b border-gray-700">
+                            <th scope="row" class="px-6 py-4 font-medium text-white">
+                                Price Leader (Lowest Price)
+                            </th>
+                            <td class="px-6 py-4 text-green-highlight">
+                                386
+                            </td>
+                            <td class="px-6 py-4">
+                                92.96
+                            </td>
+                            <td class="px-6 py-4 text-green-highlight">
+                                Most Competitive
+                            </td>
+                        </tr>
+                        <tr class="table-row-odd border-b border-gray-700">
+                            <th scope="row" class="px-6 py-4 font-medium text-white">
+                                Top 3 (2nd or 3rd)
+                            </th>
+                            <td class="px-6 py-4 text-green-highlight">
+                                353
+                            </td>
+                            <td class="px-6 py-4">
+                                109.40
+                            </td>
+                            <td class="px-6 py-4 text-green-highlight">
+                                Very Competitive
+                            </td>
+                        </tr>
+                        <tr class="table-row-even border-b border-gray-700">
+                            <th scope="row" class="px-6 py-4 font-medium text-white">
+                                Middle Tier
+                            </th>
+                            <td class="px-6 py-4">
+                                110
+                            </td>
+                            <td class="px-6 py-4">
+                                ~104.00
+                            </td>
+                            <td class="px-6 py-4 text-yellow-500">
+                                Moderate
+                            </td>
+                        </tr>
+                        <tr class="table-row-odd border-b border-gray-700">
+                            <th scope="row" class="px-6 py-4 font-medium text-white">
+                                Lower Tier (11th or worse)
+                            </th>
+                            <td class="px-6 py-4 text-red-highlight">
+                                6
+                            </td>
+                            <td class="px-6 py-4">
+                                N/A
+                            </td>
+                            <td class="px-6 py-4 text-red-highlight">
+                                Low
+                            </td>
+                        </tr>
+                        <tr class="table-row-even">
+                            <th scope="row" class="px-6 py-4 font-medium text-white">
+                                No Competitor Data
+                            </th>
+                            <td class="px-6 py-4">
+                                239
+                            </td>
+                            <td class="px-6 py-4">
+                                N/A
+                            </td>
+                            <td class="px-6 py-4 text-blue-400">
+                                Pricing Flexibility
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="mb-8">
+            <h2 class="text-xl font-semibold border-b border-gray-600 pb-2 mb-4 text-white">Strategic Opportunities 💡</h2>
+            <ul class="space-y-3 list-disc list-inside text-gray-300">
+                [cite_start]<li><strong class="text-blue-400">Margin Optimization:</strong> The middle/lower tier products, averaging around <span class="text-yellow-500">104 EUR</span>, present an opportunity for strategic price increases while potentially maintaining a competitive position (e.g., aiming for a Top 5 spot instead of Top 3). [cite: 24]</li>
+                <li><strong class="text-blue-400">Unique Product Pricing:</strong> The <span class="text-blue-400">239 products with no competitor data</span> suggest either unique product offerings or market gaps. [cite_start]Varuste has high pricing flexibility in this segment and should review pricing to maximize margins without risk of immediate competitive repricing. [cite: 25]</li>
+                [cite_start]<li><strong class="text-blue-400">Next Steps:</strong> The next action should be to identify specific products or brands within the middle/lower tier and 'No Competitor' segments where a price increase can be implemented without forfeiting the overall competitive advantage gained. [cite: 26]</li>
+            </ul>
+        </section>
+
+        <footer class="mt-10 pt-6 border-t border-gray-700 flex justify-between items-center">
+            <div class="flex items-center space-x-4">
+                <h3 class="text-lg font-semibold text-white">Next Steps Discussion:</h3>
+                <a href="https://meetings-eu1.hubspot.com/daniel-self" target="_blank" class="px-4 py-2 bg-green-600 text-white font-medium rounded-lg hover:bg-green-700 transition duration-150 shadow-md">
+                    Book a Meeting
+                </a>
+            </div>
+
+            <button onclick="downloadReport()" class="px-4 py-2 bg-blue-600 text-white font-medium rounded-lg hover:bg-blue-700 transition duration-150 shadow-md">
+                Download Report (.html)
+            </button>
+        </footer>
+
+    </div>
+</body>
+</html>
